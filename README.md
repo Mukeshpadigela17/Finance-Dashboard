@@ -71,9 +71,13 @@ Simply open index.html in your browser
 📂 Project Structure
 
 finance-dashboard/
+
 │
+
 ├── index.html      # Main UI structure
+
 ├── style.css       # Styling and layout
+
 ├── script.js       # Logic and functionality
 
 🧠 Approach
