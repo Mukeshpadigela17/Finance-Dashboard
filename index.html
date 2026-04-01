@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finance Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+  <h2>Finance Dashboard</h2>
+
+  <div>
+    <select id="role">
+      <option value="viewer">Viewer</option>
+      <option value="admin">Admin</option>
+    </select>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Summary Cards -->
+
+  <div class="cards">
+    <div class="card">
+      <h4>Balance</h4>
+      <h2 id="balance">0</h2>
+    </div>
+    <div class="card">
+      <h4>Income</h4>
+      <h2 id="income">0</h2>
+    </div>
+    <div class="card">
+      <h4>Expenses</h4>
+      <h2 id="expenses">0</h2>
+    </div>
+  </div>
+
+  <!-- Charts -->
+
+  <div class="charts">
+    <canvas id="lineChart"></canvas>
+    <canvas id="pieChart"></canvas>
+  </div>
+
+  <!-- Insights -->
+
+  <div class="section">
+    <h3>Insights</h3>
+    <div id="insights"></div>
+  </div>
+
+  <!-- Transactions -->
+
+  <div class="section">
+    <h3>Transactions</h3>
+
+```
+<input type="text" id="search" placeholder="Search category">
+
+<select id="filter">
+  <option value="all">All</option>
+  <option value="income">Income</option>
+  <option value="expense">Expense</option>
+</select>
+
+<button id="addBtn" style="display:none;">Add Transaction</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Amount</th>
+      <th>Category</th>
+      <th>Type</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+```
+
+  </div>
+
+</div>
+
+<!-- JS -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
